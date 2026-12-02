@@ -18,7 +18,7 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 
 ## Built with
 - Python and pandas, in Google Colab
-- Coming soon: my outside tool
+- [CheapShark API](https://apidocs.cheapshark.com/)
 
 ## How to run it
 1. Click **Open in Colab** above, or open `family_game_night_picker.ipynb` from this repository in [Google Colab](https://colab.research.google.com).
@@ -29,7 +29,40 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 Never type your Gemini key into the notebook: this repository is public.
 
 ## Example output
-Coming soon
+### Sub-question 1: Creative Interests
+
+Out of the 1,000 games in the Steam dataset, 21 games
+contain descriptions matching the keyword associated
+with farming.
+
+Some of the matching games include:
+
+- Stardew Valley
+- Don't Starve Together
+- Farming Simulator 22
+- Farm Together
+- Coral Island
+- Fields of Mistria
+- Sun Haven
+
+### Sub-question 2: Highest-Rated Games
+
+The matching games are filtered to include only games
+with more than 1,000 reviews. The following are the
+ten games with the highest percentage of positive reviews:
+
+| Game | Positive Reviews | Total Reviews |
+|---|---:|---:|
+| Stardew Valley | 98% | 733,626 |
+| Fields of Mistria | 97% | 16,096 |
+| Don't Starve Together | 95% | 335,405 |
+| Kenshi | 95% | 79,639 |
+| Resident Evil 7 Biohazard | 95% | 64,113 |
+| Farm Together | 94% | 17,269 |
+| Project Zomboid | 94% | 275,109 |
+| Palworld | 94% | 314,689 |
+| Farming Simulator 19 | 94% | 62,740 |
+| Farming Simulator 17 | 93% | 22,114 |
 
 ## AI Use Disclosure
 - **I used AI tools:** Yes
