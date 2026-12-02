@@ -21,12 +21,21 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 - [CheapShark API](https://apidocs.cheapshark.com/)
 
 ## How to run it
-1. Click **Open in Colab** above, or open `family_game_night_picker.ipynb` from this repository in [Google Colab](https://colab.research.google.com).
-2. Put `steam_games.csv` (in this repository) in your Google Drive, in the same folder as the notebook.
-3. Get a free Gemini API key at [aistudio.google.com](https://aistudio.google.com) (use a personal Gmail account). In Colab, click the key icon on the left (Secrets), add a secret named `GOOGLE_API_KEY` with your key as its value, and turn on **Notebook access**.
-4. Choose **Runtime → Run all**. Allow access to Google Drive when Colab asks. The last cell takes about 30 seconds.
+1. Open `Creative_Game_Finder.ipynb` from this repository
+   in [Google Colab](https://colab.research.google.com/).
+2. Download `steam_games.csv` from this repository and
+   upload it to your Google Drive in the same folder
+   as the notebook.
+3. Choose **Runtime → Run all**. Allow access to
+   Google Drive when Colab asks.
+4. Select one of the creative interests when prompted:
+   Drawing, Decorating, Renovating, Designing,
+   City Building, Construction, Farming, or Sandbox.
+5. View the matching games, the top 10 highest-rated
+   games, and the final list of games currently on sale.
 
-Never type your Gemini key into the notebook: this repository is public.
+No API key is required because this project uses
+the public CheapShark API.
 
 ## Example output
 ### Sub-question 1: Creative Interests
